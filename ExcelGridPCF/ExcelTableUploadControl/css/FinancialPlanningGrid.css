@@ -1,0 +1,326 @@
+/* Financial Planning Grid Styles */
+
+.fp-control-container {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: #333;
+}
+
+.fp-container {
+    padding: 16px;
+    background: #fff;
+    border-radius: 4px;
+}
+
+/* Guidance Banner */
+.fp-guidance {
+    background: #f0f6ff;
+    border: 1px solid #d0e3ff;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+}
+
+.fp-guidance-header {
+    font-weight: 600;
+    font-size: 14px;
+    color: #106ebe;
+    margin-bottom: 8px;
+}
+
+.fp-guidance-text {
+    width: 100%;
+    border: 1px solid #d0e3ff;
+    border-radius: 4px;
+    padding: 8px;
+    font-size: 12px;
+    resize: vertical;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.fp-guidance-text:focus {
+    outline: none;
+    border-color: #106ebe;
+}
+
+/* Upload Section */
+.fp-upload {
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    background: #f8f8f8;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+}
+
+.fp-upload-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.fp-upload-input {
+    flex: 1;
+}
+
+/* Table Wrapper */
+.fp-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+/* Table Styles */
+.fp-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.fp-table th,
+.fp-table td {
+    border: 1px solid #e0e0e0;
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.fp-table th {
+    background: #f5f5f5;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.fp-header-row {
+    background: #f8f8f8;
+}
+
+/* Column Widths */
+.fp-col-line-item {
+    min-width: 180px;
+    max-width: 250px;
+}
+
+.fp-col-scope {
+    min-width: 150px;
+    max-width: 200px;
+}
+
+.fp-col-year {
+    min-width: 100px;
+    max-width: 120px;
+    text-align: right;
+}
+
+.fp-col-year .fp-input-value {
+    text-align: right;
+}
+
+.fp-col-actions {
+    min-width: 120px;
+    white-space: nowrap;
+}
+
+/* Year Column Header */
+.fp-year-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.fp-year-label:hover {
+    background: #e0e0e0;
+}
+
+.fp-year-input {
+    width: 60px;
+    padding: 4px 8px;
+    border: 1px solid #106ebe;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.fp-year-remove {
+    background: transparent;
+    border: none;
+    color: #a80000;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    padding: 0 4px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.fp-year-label:hover .fp-year-remove {
+    opacity: 1;
+}
+
+.fp-year-remove:hover {
+    color: #d83b01;
+}
+
+/* Add Year Button */
+.fp-btn-add-year {
+    background: #106ebe;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.fp-btn-add-year:hover {
+    background: #005a9e;
+}
+
+/* Section Header */
+.fp-section-header {
+    background: #e8e8e8;
+}
+
+.fp-section-header td {
+    padding: 10px 12px;
+    font-weight: 600;
+    border: 1px solid #d0d0d0;
+}
+
+.fp-section-name {
+    color: #333;
+    font-size: 14px;
+}
+
+.fp-btn-add-row {
+    float: right;
+    background: #107c10;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.fp-btn-add-row:hover {
+    background: #0e6e0e;
+}
+
+/* Data Rows */
+.fp-data-row:nth-child(even) {
+    background: #fafafa;
+}
+
+.fp-data-row:hover {
+    background: #f0f0f0;
+}
+
+/* Inputs */
+.fp-input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #d0d0d0;
+    border-radius: 3px;
+    font-size: 13px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.fp-input:focus {
+    outline: none;
+    border-color: #106ebe;
+}
+
+.fp-input-line-item {
+    font-weight: 500;
+}
+
+.fp-input-value {
+    text-align: right;
+}
+
+/* Currency Select */
+.fp-currency-select {
+    padding: 4px 8px;
+    border: 1px solid #d0d0d0;
+    border-radius: 3px;
+    font-size: 12px;
+    margin-right: 8px;
+}
+
+/* Delete Button */
+.fp-btn-delete {
+    background: transparent;
+    border: none;
+    color: #a80000;
+    cursor: pointer;
+    font-size: 18px;
+    line-height: 1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.fp-btn-delete:hover {
+    background: #fde7e9;
+    color: #d83b01;
+}
+
+/* Section Totals */
+.fp-section-total {
+    background: #f5f5f5;
+    font-weight: 600;
+}
+
+.fp-section-total td {
+    border-top: 2px solid #d0d0d0;
+}
+
+.fp-total-label {
+    text-align: right;
+    padding-right: 12px;
+    color: #666;
+}
+
+.fp-total-value {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Grand Total */
+.fp-grand-total {
+    background: #e8e8e8;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.fp-grand-total td {
+    border-top: 2px solid #999;
+    padding: 12px;
+}
+
+/* Scrollbar styling */
+.fp-table-wrapper::-webkit-scrollbar {
+    height: 10px;
+}
+
+.fp-table-wrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.fp-table-wrapper::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 5px;
+}
+
+.fp-table-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #a1a1a1;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="ExcelGridPCF"
+           constructor="FinancialPlanningGridControl"
+           version="1.0.0"
+           display-name-key="Financial Planning Grid"
+           description-key="Editable financial planning grid with Excel import support"
+           control-type="standard"
+           api-version="1.4.0">
+
+    <!-- Input property: receives saved JSON data to load into the control -->
+    <property name="inputData"
+              display-name-key="Input Data"
+              description-key="JSON string containing existing financial plan data"
+              of-type="SingleLine.Text"
+              usage="bound"
+              required="false" />
+
+    <!-- Output property: emits JSON when data changes -->
+    <property name="outputData"
+              display-name-key="Output Data"
+              description-key="JSON string containing edited financial plan data"
+              of-type="SingleLine.Text"
+              usage="output"
+              required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/FinancialPlanningGrid.css" order="1" />
+    </resources>
+
+    <!-- Feature usage for both canvas and model-driven apps -->
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

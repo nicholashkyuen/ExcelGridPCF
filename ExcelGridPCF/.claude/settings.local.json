@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude skills *)",
+      "Bash(claude plugin *)",
+      "WebSearch",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
